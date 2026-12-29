@@ -1,0 +1,7 @@
+{
+  "appId": "com.neonsport.app",
+  "appName": "NeonSport",
+  "webDir": "dist",
+  "backgroundColor": "#05060d",
+  "android": { "adjustMarginsForEdgeToEdge": "auto" }
+}
